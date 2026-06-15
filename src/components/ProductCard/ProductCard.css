@@ -1,0 +1,112 @@
+/* src/components/ProductCard/ProductCard.css */
+
+.product-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  --button-hover: #658cff;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-card-image {
+  width: 100%;
+  height: 220px;
+  background: var(--bg-secondary);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.product-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card-content {
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+  min-height: 42px;
+}
+
+.product-card-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.product-card-button-buy {
+  margin-top: auto;
+
+  border: none;
+  border-radius: var(--radius-sm);
+
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  cursor: pointer;
+
+  background: var(--accent);
+  color: white;
+
+  transition: var(--transition);
+}
+
+.product-card-button-add {
+  margin-top: auto;
+
+  border: 0.2em solid var(--accent);
+  border-radius: var(--radius-sm);
+
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  cursor: pointer;
+
+  background: transparent;
+  color: var(--accent);
+
+  transition: var(--transition);
+}
+
+.product-card-button-buy:hover {
+  color: white;
+  background-color: var(--button-hover);
+}
+
+.product-card-button-add:hover {
+  color: white;
+  background-color: var(--accent);
+}
+
+.product-card-button:hover {
+  opacity: 0.9;
+}

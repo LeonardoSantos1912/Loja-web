@@ -1,0 +1,80 @@
+/* src/pages/Catalog/Catalog.css */
+
+.catalog-page {
+  padding: 32px;
+  color: var(--accent);
+}
+
+.catalog-header {
+  margin-bottom: 32px;
+}
+
+.catalog-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.catalog-header p {
+  color: var(--accent);
+}
+
+.catalog-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fill, minmax(260px, 1fr));
+
+  gap: 24px;
+}
+
+.catalog-empty,
+.catalog-error {
+  min-height: 400px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  text-align: center;
+}
+
+.catalog-empty p,
+.catalog-error p {
+  color: var(--text-secondary);
+}
+
+.catalog-retry-button {
+  border: none;
+  border-radius: var(--radius-sm);
+
+  padding: 12px 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  cursor: pointer;
+
+  background: var(--accent);
+  color: white;
+}
+
+.catalog-skeleton {
+  height: 360px;
+
+  border-radius: var(--radius-md);
+
+  background: var(--bg-secondary);
+
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
